@@ -33,7 +33,7 @@ public class App
          address.setX(1234.145);
 
 
-//        System.out.println(student);
+        System.out.println(student);
 //        Session session = sessionFactory.getCurrentSession();
 
         Session session = sessionFactory.openSession();
