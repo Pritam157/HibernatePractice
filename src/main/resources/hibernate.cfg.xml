@@ -25,7 +25,7 @@
 
         <!-- SQL Dialect -->
         <property name="hibernate.dialect">
-            org.hibernate.dialect.MySQLDialect
+            org.hibernate.dialect.MySQL8Dialect
         </property>
 
         <!-- Show SQL -->
@@ -33,11 +33,13 @@
         <property name="hibernate.format_sql">true</property>
 
         <!-- Schema Management -->
-        <property name="hibernate.hbm2ddl.auto">update</property>
+        <property name="hibernate.hbm2ddl.auto">create</property>
 
         <!-- Entity Mapping -->
         <mapping class="org.example.Student"/>
         <mapping class="org.example.Address"/>
+        <mapping class="com.map.Quations"/>
+        <mapping class="com.map.Answer"/>
 
     </session-factory>
 </hibernate-configuration>
