@@ -1,6 +1,8 @@
 package com.map;
 
-import javax.persistence.*;
+//import javax.persistence.*;
+
+import jakarta.persistence.*;
 
 @Entity
 public class Answer {
@@ -9,7 +11,7 @@ public class Answer {
     private int answerId;
     private String answer;
 
-    @OneToOne(mappedBy = "answer")
+    @ManyToOne
     private Quations quations;
 
     public Answer(Quations quations, String answer, int answerId) {

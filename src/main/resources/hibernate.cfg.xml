@@ -25,7 +25,7 @@
 
         <!-- SQL Dialect -->
         <property name="hibernate.dialect">
-            org.hibernate.dialect.MySQL8Dialect
+            org.hibernate.dialect.MySQLDialect
         </property>
 
         <!-- Show SQL -->

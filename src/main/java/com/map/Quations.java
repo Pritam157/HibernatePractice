@@ -1,6 +1,10 @@
 package com.map;
 
-import javax.persistence.*;
+//import javax.persistence.*;
+
+import jakarta.persistence.*;
+
+import java.util.List;
 
 @Entity
 public class Quations {
@@ -9,20 +13,18 @@ public class Quations {
     private int quationId;
     private String string;
 
-    @OneToOne
-    @JoinColumn(name = "answer_id")
-    private Answer answer;
+    @OneToMany(mappedBy = "quations")
+    List<Answer> answers;
 
-
-    public Quations(int quationId, String string, Answer answer) {
+    public Quations(int quationId, String string, List<Answer> answers) {
         this.quationId = quationId;
         this.string = string;
-        this.answer = answer;
+        this.answers = answers;
     }
-
 
     public Quations() {
     }
+
 
     public int getQuationId() {
         return quationId;
@@ -40,20 +42,12 @@ public class Quations {
         this.string = string;
     }
 
-    public Answer getAnswer() {
-        return answer;
+    public List<Answer> getAnswers() {
+        return answers;
     }
 
-    public void setAnswer(Answer answer) {
-        this.answer = answer;
+    public void setAnswers(List<Answer> answers) {
+        this.answers = answers;
     }
 
-    @Override
-    public String toString() {
-        return "Quations{" +
-                "quationId=" + quationId +
-                ", string='" + string + '\'' +
-                ", answer=" + answer +
-                '}';
-    }
 }

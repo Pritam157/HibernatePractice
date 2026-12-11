@@ -1,8 +1,8 @@
 package org.example;
 
-//import jakarta.persistence.*;
+import jakarta.persistence.*;
 
-import javax.persistence.*;
+//import javax.persistence.*;
 
 
 @Entity
